@@ -1,0 +1,68 @@
+body {
+    padding: 10rem 5rem;
+}
+
+button {
+    padding: .5rem 1rem;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    border-radius: .3rem;
+    color: #fff;
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.popover {
+    font-size: .875rem;
+    max-width: 276px;
+    border: 1px solid rgba(0, 0, 0, .2);
+    border-radius: .3rem;
+    z-index: 2;
+}
+
+.popover .arrow {
+    position: absolute;
+    display: block;
+    width: 1rem;
+    height: .5rem;
+    left: calc(50% - .5rem);
+}
+
+.popover .arrow::after, .popover .arrow::before {
+    position: absolute;
+    display: block;
+    content: "";
+    border-color: transparent;
+    border-style: solid;
+    box-sizing: border-box;
+    border-width: .5rem .5rem 0;
+}
+
+.popover .arrow::after {
+    bottom: 1px;
+    border-top-color: #fff;
+}
+
+.popover .arrow::before {
+    bottom: 0;
+    border-top-color: rgba(0, 0, 0, .25);
+}
+
+.popover-header:empty {
+    display: none;
+}
+
+.popover-header {
+    padding: .5rem .75rem;
+    margin: 0;
+    font-size: 1rem;
+    background-color: #f7f7f7;
+    border-bottom: 1px solid #ebebeb;
+    border-top-left-radius: calc(.3rem - 1px);
+    border-top-right-radius: calc(.3rem - 1px);
+}
+
+.popover-body {
+    padding: .5rem .75rem;
+    color: #212529;
+}

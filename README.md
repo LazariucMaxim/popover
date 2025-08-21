@@ -1,0 +1,2 @@
+[![Build status](https://ci.appveyor.com/api/projects/status/qh4dcjsqpxvukuob?svg=true)](https://ci.appveyor.com/project/LazariucMaxim/popover)
+![CI](https://github.com/LazariucMaxim/popover/actions/workflows/main.yml/badge.svg)
